@@ -1,2 +1,2 @@
-# real-estate-investment-case
-AFM 244 International Real Estate investment case.
+# Real-Estate-Investment-Case
+AFM 244 International Real Estate investment case
